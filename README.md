@@ -237,6 +237,8 @@ Gebaut und veröffentlicht wird über `.github/workflows/images.yml` nach
 `ghcr.io/eclipse-fennec/dcat.atlas.ui`, getaggt mit Commit-SHA, Branch und
 Paketversion; `latest` nur vom Standard-Branch. Die Reihenfolge ist bauen →
 starten → prüfen → pushen, damit kein ungetestetes Image in der Registry landet.
+Jeden Montag baut der Workflow den Standard-Branch neu, damit das Image die
+Korrekturen seines Basis-Images bekommt.
 
 ## EMFTs-Abhängigkeiten
 

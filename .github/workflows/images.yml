@@ -18,6 +18,9 @@ on:
   pull_request:
     paths-ignore: ['**/*.md']
   workflow_dispatch:
+  # Wöchentlicher Neubau: das Image bekommt die Korrekturen seines Basis-Images.
+  schedule:
+    - cron: '10 4 * * 1'
 
 env:
   REGISTRY: ghcr.io
